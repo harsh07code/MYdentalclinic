@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drausheelmimroth.com/sitemap.xml
+
+# Dr. Susheel Mimroth Dentistry
+# Update the Sitemap URL above with your actual domain after deployment

@@ -1,0 +1,8 @@
+# Dev files
+*.py
+.DS_Store
+BrightSmile-Delivery/
+clinicguidelines.md
+gemini.md
+CLIENT_HANDOFF.md
+.gemini/

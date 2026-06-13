@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Thank You! — Shubham Dental Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .thankyou-wrapper {
+      min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; text-align: center;
+      background: var(--bg-gradient-hero);
+      padding: 40px 20px;
+    }
+    .thankyou-box {
+      background: white; padding: 60px 48px;
+      border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+      max-width: 560px; width: 100%;
+      border: 1px solid var(--border-light);
+    }
+    .check-icon {
+      width: 100px; height: 100px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(45, 155, 99, 0.1) 0%, rgba(164, 226, 109, 0.15) 100%);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 24px; font-size: 48px; color: var(--health-accent);
+    }
+    .thankyou-box h1 { font-size: 32px; margin-bottom: 12px; }
+    .thankyou-box p { font-size: 17px; }
+    .thankyou-actions {
+      display: flex; flex-direction: column; gap: 14px;
+      align-items: center; margin-top: 32px;
+    }
+    .thankyou-actions .btn { width: 100%; max-width: 300px; }
+    
+    .booking-summary-card {
+      background: var(--bg-light); border: 1px solid var(--border-light);
+      border-radius: var(--radius-md); padding: 24px; text-align: left;
+      margin: 24px 0; display: none;
+    }
+    .booking-summary-card h3 { font-size: 18px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;}
+    .summary-grid { display: grid; grid-template-columns: 1fr; gap: 12px; font-size: 15px;}
+    .summary-grid div { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(0,0,0,0.05); padding-bottom: 8px;}
+    .summary-grid div:last-child { border-bottom: none; padding-bottom: 0;}
+    .summary-grid span.label { color: var(--text-muted); font-weight: 500;}
+    .summary-grid span.val { color: var(--text-primary); font-weight: 600; text-align: right;}
+
+    .next-steps-list { text-align: left; background: var(--bg-cream); padding: 20px; border-radius: var(--radius-md); margin-top: 24px; display: none;}
+    .next-steps-list h4 { font-size: 16px; margin-bottom: 12px; margin-top: 0;}
+    .next-steps-list ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px;}
+    .next-steps-list li { display: flex; align-items: center; gap: 10px; font-size: 14px;}
+  </style>
+
+  <!-- Mobile App / PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F3B25">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+
+</head>
+<body>
+
+  <a href="tel:+918209677176" class="call-float float-btn" aria-label="Call Now"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/919602111888" class="whatsapp-float float-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <div class="thankyou-wrapper">
+    <div class="thankyou-box">
+      <div class="check-icon"><i class="fas fa-check-circle"></i></div>
+      <h1>Thank You! Your Appointment Request Has Been Received</h1>
+      <p style="margin-bottom: 8px;">Our reception team will review your request and contact you shortly.</p>
+      <p style="font-size:15px;color:var(--text-muted); margin-bottom: 16px;">For faster assistance, you can also message us directly on WhatsApp or call the clinic.</p>
+
+      <div class="booking-summary-card" id="booking-summary-card">
+        <h3><i class="fas fa-clipboard-list"></i> Your Request Summary</h3>
+        <div class="summary-grid">
+          <div><span class="label">Name</span> <span class="val" id="dyn-name">-</span></div>
+          <div><span class="label">Service</span> <span class="val" id="dyn-service">-</span></div>
+          <div><span class="label">Date</span> <span class="val" id="dyn-date">-</span></div>
+          <div><span class="label">Time</span> <span class="val" id="dyn-time">-</span></div>
+          <div><span class="label">Phone</span> <span class="val" id="dyn-phone">-</span></div>
+        </div>
+      </div>
+
+      <div class="next-steps-list" id="next-steps-list">
+        <h4><i class="fas fa-info-circle"></i> What Happens Next</h4>
+        <ul>
+          <li><span>📞</span> Our receptionist will call you within 2 hours</li>
+          <li><span>✅</span> Your preferred slot will be verified</li>
+          <li><span>🦷</span> Visit us on your appointment day</li>
+        </ul>
+      </div>
+
+      <div class="thankyou-actions">
+        <a href="#" id="btn-calendar" class="btn btn-primary" target="_blank" rel="noopener" style="display: none; background: #4285F4; color: white; border-color: #4285F4; justify-content: center;">
+          <i class="far fa-calendar-plus" style="margin-right: 8px;"></i> Add to My Calendar
+        </a>
+        <a href="tel:+918209677176" class="btn btn-primary" style="background: #1A3C5E; border-color: #1A3C5E;">
+          <i class="fas fa-phone-alt"></i> Call Clinic Now
+        </a>
+        <a href="https://wa.me/919602111888?text=Hello%2C%20I%20just%20submitted%20an%20appointment%20request%20on%20your%20website." class="btn btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> WhatsApp Us <span class="btn-arrow" style="background:rgba(255,255,255,0.2);"><i class="fas fa-arrow-right" style="color:white;"></i></span>
+        </a>
+        <a class='btn btn-outline' href='/' style='border: none; margin-top: 0px; color: var(--text-secondary);'>
+          <i class="fas fa-home"></i> Back to Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer bg-primary text-white">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class='logo text-white' href='/'>
+            <i class="fas fa-tooth"></i> Shubham Dental Clinic
+          </a>
+          <p class="mt-20">Blending Art, Skill & Precision Keeping your smiles bright and healthy for years.</p>
+          <div class="social-icons mt-20">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href='/about'>About Us</a></li>
+            <li><a href='/doctor'>Our Doctor</a></li>
+            <li><a href='/faq'>FAQs</a></li>
+            <li><a href='/contact'>Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Services</h3>
+          <ul>
+            <li><a href='/service-rootcanal'>Root Canal Treatment</a></li>
+            <li><a href='/service-general'>Restorative Dentistry</a></li>
+            <li><a href='/service-cosmetic'>Cosmetic Dentistry</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-pediatric'>Kids Dental Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> <a href="tel:+918209677176">+91 8209677176</a></li>
+            <li><i class="fab fa-whatsapp text-whatsapp"></i> <a href="https://wa.me/919602111888">wa.me/919602111888</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Maharana Pratap Circle, 171/06, Haldighati Marg, Opp. Mewar Apartment, Sector 17, Pratap Nagar, Jaipur, Rajasthan 302033</li>
+            <li><i class="far fa-clock"></i> Monday to Saturdays 10:00 a.m. to 1:30 p.m., 4:00 p.m. to 8:30 p.m.<br>Sunday from 11:00 a.m. to 1:00 p.m., or an emergency appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Shubham Dental Clinic. All rights reserved. | <a href='/privacy-policy' style='color: rgba(255,255,255,0.7);'>Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+
+  <script>
+    function buildCalendarLink(service, date, time) {
+      // Format date for Google Calendar: YYYYMMDD
+      const eventDate = new Date(`${date} ${time}`);
+      
+      const pad = (n) => String(n).padStart(2, '0');
+      const startStr = `${eventDate.getFullYear()}${pad(eventDate.getMonth()+1)}${pad(eventDate.getDate())}T${pad(eventDate.getHours())}${pad(eventDate.getMinutes())}00`;
+      
+      // Add 1 hour for end time
+      eventDate.setHours(eventDate.getHours() + 1);
+      const endStr = `${eventDate.getFullYear()}${pad(eventDate.getMonth()+1)}${pad(eventDate.getDate())}T${pad(eventDate.getHours())}${pad(eventDate.getMinutes())}00`;
+
+      const calURL = `https://www.google.com/calendar/render?action=TEMPLATE`
+        + `&text=Dental+Appointment+-+Shubham Dental Clinic+Clinic`
+        + `&dates=${startStr}/${endStr}`
+        + `&details=Service:+${encodeURIComponent(service)}%0AClinic:+Shubham Dental Clinic+Dental%0APhone:+XXXXX+XXXXX`
+        + `&location=Shubham Dental Clinic+Dental+Clinic,+Jaipur`;
+
+      return calURL;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      
+      if(params.has('name') && params.has('date')) {
+        const name = params.get('name') || 'Patient';
+        const service = params.get('service') || 'Dental Consultation';
+        const date = params.get('date') || 'your selected date';
+        const time = params.get('time') || 'your selected time';
+        const phone = params.get('phone') || '';
+        
+        // Populate summary
+        document.getElementById('dyn-name').textContent = name;
+        document.getElementById('dyn-service').textContent = service;
+        document.getElementById('dyn-date').textContent = date;
+        document.getElementById('dyn-time').textContent = time;
+        document.getElementById('dyn-phone').textContent = phone;
+        
+        document.getElementById('booking-summary-card').style.display = 'block';
+        document.getElementById('next-steps-list').style.display = 'block';
+        
+        const calUrl = buildCalendarLink(service, date, time);
+        
+        const calBtn = document.getElementById('btn-calendar');
+        calBtn.href = calUrl;
+        calBtn.style.display = 'flex'; // show the button
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Blog — Shubham Dental Clinic</title>
+  <meta name="description"
+    content="Expert dental tips, advice, and insights from the Shubham Dental Clinic team. Stay informed about oral health.">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta property="og:title" content="Dental Health Blog — Shubham Dental Clinic">
+  <meta property="og:description"
+    content="Expert articles on oral health, dental care tips, treatment guides, and more from our dental specialist.">
+  <meta property="og:image" content="assets/images/large-treat.jpeg">
+  <meta property="og:type" content="website">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Mobile App / PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F3B25">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+
+</head>
+
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container d-flex justify-between align-center">
+      <a class='logo' href='/'><i class="fas fa-tooth"></i> Shubham Dental Clinic</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span class="bar"></span><span
+          class="bar"></span><span class="bar"></span></button>
+      <nav class="nav-links" id="nav-links">
+        <a href='/'>Home</a>
+        <a href='/about'>About</a>
+        <div class="dropdown">
+          <a href='/services'>Services <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href='/service-general'>General Dentistry</a></li>
+            <li><a href='/service-whitening'>Teeth Whitening</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-orthodontics'>Orthodontics</a></li>
+            <li><a href='/service-rootcanal'>Root Canal</a></li>
+            <li><a href='/service-pediatric'>Pediatric</a></li>
+          </ul>
+        </div>
+        <a href='/doctor'>Doctor</a>
+        
+        <a class='active' href='/blog'>Blog</a>
+        <a href='/contact'>Contact</a>
+      </nav>
+      
+    </div>
+  </header>
+
+  <a href="tel:+918209677176" class="call-float float-btn" aria-label="Call Now"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/919602111888" class="whatsapp-float float-btn" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <!-- Page Header -->
+  <section class="hero-section" style="padding:80px 0;">
+    <div class="container text-center fade-up-hero">
+      <span class="section-tag"><i class="fas fa-newspaper"></i> Our Blog</span>
+      <h1>Latest Dental Insights</h1>
+      <p style="max-width:560px;margin:0 auto;">Expert tips, advice, and updates from our certified dental specialist.
+      </p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="section-padding">
+    <div class="container grid-3 stagger-children">
+
+      <!-- Blog Card 1 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/general-dentistry.webp" alt="5 Signs You Need to Visit a Dentist" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 4 min read</span>
+          </div>
+          <h3>5 Signs You Need to Visit a Dentist Immediately</h3>
+          <p>Discover the early warning signs of dental problems that should not be ignored.</p>
+          <a class='read-more' href='/blog-post-1'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/blog-flossing.webp" alt="How to Choose the Right Toothbrush" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 3 min read</span>
+          </div>
+          <h3>How to Choose the Right Toothbrush for Your Teeth</h3>
+          <p>Soft, medium, or hard bristles? Learn what kind of toothbrush our dentists recommend.</p>
+          <a class='read-more' href='/blog-post-2'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/teeth-whitening.webp" alt="The Truth About Teeth Whitening" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 5 min read</span>
+          </div>
+          <h3>The Truth About Teeth Whitening: Myths vs Facts</h3>
+          <p>Does whitening damage enamel? We break down the most common misconceptions.</p>
+          <a class='read-more' href='/blog-post-3'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 4 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/blog-gum-disease.webp" alt="Understanding Gum Disease" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 6 min read</span>
+          </div>
+          <h3>Understanding Gum Disease: Prevention & Treatment</h3>
+          <p>Learn the stages, warning signs, and how to protect yourself from periodontal disease.</p>
+          <a class='read-more' href='/blog-post-4'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 5 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/blog-dental-anxiety.webp" alt="Overcoming Dental Anxiety" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 5 min read</span>
+          </div>
+          <h3>How to Overcome Dental Anxiety: A Patient's Guide</h3>
+          <p>Proven strategies to manage dental fear and have a comfortable clinic experience.</p>
+          <a class='read-more' href='/blog-post-5'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 6 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/blog-flossing.webp" alt="Importance of Flossing" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 4 min read</span>
+          </div>
+          <h3>Why Flossing Is Non-Negotiable for Oral Health</h3>
+          <p>Brushing alone cleans only 60% of tooth surfaces. Here's why flossing is crucial.</p>
+          <a class='read-more' href='/blog-post-6'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 7 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/blog-diet-teeth.webp" alt="Foods for Healthy Teeth" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 6 min read</span>
+          </div>
+          <h3>Foods That Strengthen Your Teeth Naturally</h3>
+          <p>Evidence-based nutrition advice for stronger enamel, healthier gums, and a brighter smile.</p>
+          <a class='read-more' href='/blog-post-7'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 8 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/dental-implants.webp" alt="Complete Guide to Dental Implants" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 7 min read</span>
+          </div>
+          <h3>The Complete Guide to Dental Implants</h3>
+          <p>Everything you need to know: procedure, benefits, candidacy, and aftercare.</p>
+          <a class='read-more' href='/blog-post-8'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Blog Card 9 -->
+      <div class="blog-card hover-lift fade-up-scroll">
+        <div class="card-img-zoom">
+          <img src="assets/images/large-treat.jpeg" alt="Regular Dental Check-ups" loading="lazy">
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 5 min read</span>
+          </div>
+          <h3>Why Regular Dental Check-ups Are Essential</h3>
+          <p>The six-month rule explained: how preventive visits save your teeth and your wallet.</p>
+          <a class='read-more' href='/blog-post-9'>Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding" style="padding-top:0;">
+    <div class="cta-banner text-center fade-up-scroll">
+      <h2>Have a Dental Question?</h2>
+      <p class="mb-30">Our experts are always ready to help. Reach out anytime!</p>
+      <a class='btn btn-teal' href='/contact'>Ask Our Doctor <span class="btn-arrow"><i
+            class="fas fa-arrow-right"></i></span></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-primary text-white">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class='logo text-white' href='/'>
+            <i class="fas fa-tooth"></i> Shubham Dental Clinic
+          </a>
+          <p class="mt-20">Blending Art, Skill & Precision Keeping your smiles bright and healthy for years.</p>
+          <div class="social-icons mt-20">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href='/about'>About Us</a></li>
+            <li><a href='/doctor'>Our Doctor</a></li>
+            <li><a href='/faq'>FAQs</a></li>
+            <li><a href='/contact'>Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Services</h3>
+          <ul>
+            <li><a href='/service-rootcanal'>Root Canal Treatment</a></li>
+            <li><a href='/service-general'>Restorative Dentistry</a></li>
+            <li><a href='/service-cosmetic'>Cosmetic Dentistry</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-pediatric'>Kids Dental Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> <a href="tel:+918209677176">+91 8209677176</a></li>
+            <li><i class="fab fa-whatsapp text-whatsapp"></i> <a href="https://wa.me/919602111888">wa.me/919602111888</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Maharana Pratap Circle, 171/06, Haldighati Marg, Opp. Mewar Apartment, Sector 17, Pratap Nagar, Jaipur, Rajasthan 302033</li>
+            <li><i class="far fa-clock"></i> Monday to Saturdays 10:00 a.m. to 1:30 p.m., 4:00 p.m. to 8:30 p.m.<br>Sunday from 11:00 a.m. to 1:00 p.m., or an emergency appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Shubham Dental Clinic. All rights reserved. | <a href='/privacy-policy' style='color: rgba(255,255,255,0.7);'>Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+
+</html>

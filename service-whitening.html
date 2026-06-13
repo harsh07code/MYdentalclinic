@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Teeth Whitening — Shubham Dental Clinic</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Mobile App / PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F3B25">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container d-flex justify-between align-center">
+      <a class='logo' href='/'><i class="fas fa-tooth"></i> Shubham Dental Clinic</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+      <nav class="nav-links" id="nav-links">
+        <a href='/'>Home</a>
+        <a href='/about'>About</a>
+        <div class="dropdown">
+          <a class='active' href='/services'>Services <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href='/service-general'>General Dentistry</a></li>
+            <li><a href='/service-whitening'>Teeth Whitening</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-orthodontics'>Orthodontics</a></li>
+            <li><a href='/service-rootcanal'>Root Canal</a></li>
+            <li><a href='/service-pediatric'>Pediatric</a></li>
+          </ul>
+        </div>
+        <a href='/doctor'>Doctor</a>
+        
+        <a href='/blog'>Blog</a>
+        <a href='/contact'>Contact</a>
+      </nav>
+      
+    </div>
+  </header>
+
+   <!-- Floating Call / WhatsApp Buttons -->
+  <a href="tel:+918209677176" class="call-float float-btn"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/919602111888?text=Hi%2C%20I%20want%20to%20know%20more%20about%20teeth%20whitening%20and%20consultation%20availability." class="whatsapp-float float-btn" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+
+  <section class="bg-primary text-white section-padding fade-up-hero" style="background: var(--primary) url('https://www.transparenttextures.com/patterns/stardust.png');">
+    <div class="container text-center">
+      <h1 style="color: white; margin-bottom: 8px;">Teeth Whitening</h1>
+      <p style="color: #A4E26D; font-size: 18px; font-weight: 500;">Professional whitening for a brighter smile.</p>
+    </div>
+  </section>
+
+  <section class="why-choose-us section-padding">
+    <div class="container split-grid" style="align-items: start;">
+      <div class="wcu-image fade-up-scroll">
+        <img src="assets/images/teeth-whitening.webp" alt="Teeth Whitening detail image" loading="lazy" style="border-radius:16px; object-fit:cover; width: 100%; height: 600px; box-shadow: var(--shadow-lg);">
+      </div>
+      <div class="wcu-content fade-up-scroll" style="padding-top: 10px;">
+        
+        <h2>Overview</h2>
+        <p class="mb-20">Our professional teeth whitening services provide vastly superior results compared to over-the-counter products. We use safe, high-grade bleaching agents that remove deep stains.</p>
+        
+        <h2>Benefits</h2>
+        <ul class="feature-list mt-10 mb-20">
+          <li><i class="fas fa-check-circle text-health"></i> Immediate results within one session.</li>
+          <li><i class="fas fa-check-circle text-health"></i> Highly safe and monitored by professionals.</li>
+          <li><i class="fas fa-check-circle text-health"></i> Boosts your confidence dramatically.</li>
+        </ul>
+
+        <h2>Procedure & Aftercare</h2>
+        <p class="mb-20">A protective gel is applied to your gums, followed by the whitening agent on your teeth, which is activated by a special light. Avoid staining drinks like coffee and red wine for 48 hours post-treatment.</p>
+        
+
+        <div class="mt-40" style="padding: 24px; background: var(--bg-cream); border: 1px solid var(--accent); border-radius: 16px; text-align: center;">
+          <h3 style="font-size: 20px; margin-bottom: 8px;">Ready to Proceed?</h3>
+          <p style="font-size: 15px; margin-bottom: 20px;">Contact us today to schedule your consultation and take the first step towards a healthier smile.</p>
+          <a href="https://wa.me/919602111888?text=Hi%2C%20I%20am%20interested%20in%20Teeth Whitening.%20Please%20provide%20more%20information." class="btn btn-teal" target="_blank" rel="noopener"><i class="fab fa-whatsapp" style="font-size: 18px;"></i> Request via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    </section>
+
+  <section class="faq-section section-padding bg-light">
+    <div class="container">
+      <div class="section-heading text-center">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-accordion mt-40" style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-card open" onclick="toggleLocalFaq(this)">
+          <div class="faq-card-header"><h3>Is teeth whitening painful?</h3><span class="faq-icon"><i class="fas fa-chevron-down"></i></span></div>
+          <div class="faq-card-body"><div class="faq-card-body-inner">Most patients experience no pain. Some may feel slight sensitivity, which subsides within 24 hours.</div></div>
+        </div>
+        <div class="faq-card " onclick="toggleLocalFaq(this)">
+          <div class="faq-card-header"><h3>How long do the results last?</h3><span class="faq-icon"><i class="fas fa-chevron-down"></i></span></div>
+          <div class="faq-card-body"><div class="faq-card-body-inner">Results can last from 6 months to 2 years, depending on your dietary habits (like coffee or smoking).</div></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      function toggleLocalFaq(card) {
+        let allCards = card.parentElement.querySelectorAll('.faq-card');
+        allCards.forEach(c => { if (c !== card) c.classList.remove('open'); });
+        card.classList.toggle('open');
+      }
+    </script>
+  </section>
+
+  <section class="section-padding" style="padding-top:0;">
+    <div class="cta-banner text-center" style="margin-top: 60px;">
+      <h2>Ready to Brighten Your Smile?</h2>
+      <p class="mb-30">Request a free consultation today.</p>
+      <div class="hero-ctas justify-center">
+        <a class='btn btn-teal' href='/contact'>Request Appointment <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+        <a href="https://wa.me/919602111888" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Us <span class="btn-arrow"><i class="fas fa-phone"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-light">
+    <div class="container text-center fade-up-scroll">
+      <span class="section-tag"><i class="fas fa-book-open"></i> Related Learning</span>
+      <h2>Learn More From Our Blog</h2>
+      <p class="mb-30" style="max-width: 600px; margin: 0 auto;">Read related articles carefully crafted by our experienced dental professionals.</p>
+      <a class='btn btn-outline' href='/blog'>Read All Articles <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-primary text-white">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class='logo text-white' href='/'>
+            <i class="fas fa-tooth"></i> Shubham Dental Clinic
+          </a>
+          <p class="mt-20">Blending Art, Skill & Precision Keeping your smiles bright and healthy for years.</p>
+          <div class="social-icons mt-20">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href='/about'>About Us</a></li>
+            <li><a href='/doctor'>Our Doctor</a></li>
+            <li><a href='/faq'>FAQs</a></li>
+            <li><a href='/contact'>Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Services</h3>
+          <ul>
+            <li><a href='/service-rootcanal'>Root Canal Treatment</a></li>
+            <li><a href='/service-general'>Restorative Dentistry</a></li>
+            <li><a href='/service-cosmetic'>Cosmetic Dentistry</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-pediatric'>Kids Dental Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> <a href="tel:+918209677176">+91 8209677176</a></li>
+            <li><i class="fab fa-whatsapp text-whatsapp"></i> <a href="https://wa.me/919602111888">wa.me/919602111888</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Maharana Pratap Circle, 171/06, Haldighati Marg, Opp. Mewar Apartment, Sector 17, Pratap Nagar, Jaipur, Rajasthan 302033</li>
+            <li><i class="far fa-clock"></i> Monday to Saturdays 10:00 a.m. to 1:30 p.m., 4:00 p.m. to 8:30 p.m.<br>Sunday from 11:00 a.m. to 1:00 p.m., or an emergency appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Shubham Dental Clinic. All rights reserved. | <a href='/privacy-policy' style='color: rgba(255,255,255,0.7);'>Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

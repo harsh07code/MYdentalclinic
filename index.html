@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Shubham Dental Clinic — Expert Dental Care | Call +91 8209677176</title>
+  <meta name="description" content="Learn about Shubham Dental Clinic — our mission, values, and 15+ years of excellence in dental care.">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta property="og:title" content="About Us — Shubham Dental Clinic">
+  <meta property="og:description" content="Learn about our mission, our expert dental team, and our state-of-the-art clinic facilities.">
+  <meta property="og:image" content="assets/images/hero-clinic.png">
+  <meta property="og:type" content="website">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Mobile App / PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F3B25">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container d-flex justify-between align-center">
+      <a class='logo' href='/'><i class="fas fa-tooth"></i> Shubham Dental Clinic</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+      <nav class="nav-links" id="nav-links">
+        <a class='active' href='/'>Home</a>
+        <a href='/about'>About</a>
+        <div class="dropdown">
+          <a href='/services'>Services <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href='/service-rootcanal'>Root Canal Treatment</a></li>
+            <li><a href='/service-general'>Restorative Dentistry</a></li>
+            <li><a href='/service-cosmetic'>Cosmetic Dentistry</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-veneers'>Veneers & Laminates</a></li>
+            <li><a href='/service-pediatric'>Kids Dental Care</a></li>
+          </ul>
+        </div>
+        <a href='/doctor'>Doctor</a>
+        <a href='/blog'>Blog</a>
+        <a href='/contact'>Contact</a>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Floating Buttons -->
+  <a href="tel:+918209677176" class="call-float float-btn" aria-label="Call Now"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/919602111888" class="whatsapp-float float-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<!-- ═══════════════════════════════════════
+       HERO SECTION — Premium Gradient
+       ═══════════════════════════════════════ -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content fade-up-hero">
+        <div class="trust-badge">
+          <i class="fas fa-shield-halved"></i> Top-Rated Dental Clinic
+        </div>
+        <h1>Premium Dental Care for a Lifelong, Confident Smile</h1>
+        <p>Experience world-class dental treatments delivered with comfort, precision, and a personal touch. We turn every dental visit into a 5-star experience.</p>
+        <div class="hero-ctas">
+          <a class='btn btn-teal' href='/contact'>Book Appointment <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          <a href="https://wa.me/919602111888?text=Hi%2C%20I%20want%20to%20book%20a%20dental%20appointment." class="btn btn-white" target="_blank"><i class="fab fa-whatsapp" style="color:#25D366;font-size:18px;"></i> WhatsApp Us <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+        </div>
+        <div class="trust-icons">
+          <span><i class="fas fa-star"></i> 500+ 5-Star Reviews</span>
+          <span><i class="fas fa-award"></i> 15+ Years Excellence</span>
+          <span><i class="fas fa-user-md"></i> Certified Experts</span>
+        </div>
+      </div>
+      <div class="hero-image fade-up-hero" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; height: 480px; position: relative;">
+        <img loading="lazy" src="assets/images/folded-hand.jpeg" alt="Happy Patient at Shubham Dental Clinic" style="grid-row: span 2; height: 100%; object-fit: cover;">
+        <img loading="eager" src="assets/images/large-treat.jpeg" alt="Modern Dental Equipment at Shubham Dental Clinic" style="height: 100%; object-fit: cover;">
+        <img loading="lazy" src="assets/images/small-treat.jpeg" alt="Dentist Team at Shubham Dental Clinic" style="height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       STATS BAR — Floating Dividers
+       ═══════════════════════════════════════ -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-item fade-up-scroll">
+        <h2 class="counter" data-target="5000">0</h2><span>+</span>
+        <p>Patients Served</p>
+      </div>
+      <div class="stat-item fade-up-scroll">
+        <h2 class="counter" data-target="15">0</h2><span>+</span>
+        <p>Years of Experience</p>
+      </div>
+      <div class="stat-item fade-up-scroll">
+        <h2 class="counter" data-target="1">0</h2>
+        <p>Specialist Doctor</p>
+      </div>
+      <div class="stat-item fade-up-scroll">
+        <h2 class="counter" data-target="97">0</h2><span>%</span>
+        <p>Patient Satisfaction</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES — Premium Cards
+       ═══════════════════════════════════════ -->
+  <section class="services-section section-padding">
+    <div class="container">
+      <div class="section-heading text-center fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-tooth"></i> Our Expertise</span>
+        <h2>Comprehensive Dental Services</h2>
+        <p>From routine checkups to advanced treatments — all under one roof with the finest care.</p>
+      </div>
+      <div class="grid-3 services-grid mt-40 stagger-children">
+        <!-- Service Card 1 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/root-canal.webp" alt="Root Canal Treatment" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Root Canal Treatment</h3>
+            <p>Advanced, pain-free root canal procedures to save infected teeth and relieve pain fast.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-rootcanal'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/general-dentistry.webp" alt="Restorative Dentistry" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Restorative Dentistry</h3>
+            <p>High-quality fillings, crowns, and restorations to return strength and function to your teeth.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-general'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+        <!-- Service Card 3 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/teeth-whitening.webp" alt="Smile Designing & Cosmetic Dentistry" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Cosmetic Dentistry & Smile Design</h3>
+            <p>Comprehensive smile design transformations, bonding, and aesthetic makeovers.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-cosmetic'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+        <!-- Service Card 4 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/dental-implants.webp" alt="Dental Implants" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Dental Implants</h3>
+            <p>Permanent, high-quality titanium tooth replacements that look, feel, and function like natural teeth.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-implants'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+        <!-- Service Card 5 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/orthodontics.webp" alt="Dental Veneers & Laminates" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Dental Veneers & Laminates</h3>
+            <p>Ultra-thin, custom shell restorations to mask stains, chips, and minor misalignment.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-veneers'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+        <!-- Service Card 6 -->
+        <div class="service-card hover-lift fade-up-scroll" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3" style="padding: 0;">
+          <img src="assets/images/pediatric.webp" alt="Kids Dental Care" loading="lazy" style="border-radius: 20px 20px 0 0; width: 100%; height: 200px; object-fit: cover;">
+          <div style="padding: 24px;">
+            <h3>Kids Dental Care</h3>
+            <p>Gentle, pediatric dental care in a friendly and fun environment that kids love.</p>
+            <a class='btn btn-outline full-width mt-20' href='/service-pediatric'>Learn More <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    <div class="text-center mt-40 fade-up-scroll">
+        <a class='btn btn-teal' href='/services'>View All Services <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       WHY CHOOSE US — Split Layout
+       ═══════════════════════════════════════ -->
+  <section class="why-choose-us section-padding bg-cream">
+    <div class="container split-grid">
+      <div class="wcu-image fade-up-scroll">
+        <img src="assets/images/about-clinic.jpeg" alt="Modern Dental Equipment at Shubham Dental Clinic">
+      </div>
+      <div class="wcu-content fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-heart"></i> Why Shubham Dental Clinic</span>
+        <h2>Why Patients Choose Shubham Dental Clinic</h2>
+        <p class="mb-30">We combine advanced technology with compassionate care to ensure the best dental experience for you and your family.</p>
+        <ul class="feature-list">
+          <li><i class="fas fa-check-circle"></i> State-of-the-art dental equipment</li>
+          <li><i class="fas fa-check-circle"></i> Pain-free treatment techniques</li>
+          <li><i class="fas fa-check-circle"></i> Transparent pricing — no hidden costs</li>
+          <li><i class="fas fa-check-circle"></i> Flexible appointment scheduling</li>
+          <li><i class="fas fa-check-circle"></i> Experienced and certified specialists</li>
+          <li><i class="fas fa-check-circle"></i> Easy booking via WhatsApp or phone</li>
+        </ul>
+        <div class="mt-30">
+          <a class='btn btn-teal' href='/about'>Learn About Us <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       DOCTOR — Team Grid
+       ═══════════════════════════════════════ -->
+  <section class="doctor-section section-padding">
+    <div class="container">
+      <div class="section-heading text-center fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-stethoscope"></i> Expert Team</span>
+        <h2>Meet Our Specialist</h2>
+        <p>Our certified dental specialist is committed to your oral health and well-being.</p>
+      </div>
+      <div class="d-flex justify-center mt-40 stagger-children" style="max-width: 400px; margin: 40px auto 0;">
+        <!-- Doctor 1 -->
+        <div class="doctor-card hover-lift fade-up-scroll" style="width: 100%;">
+          <div class="card-img-zoom">
+            <img loading="lazy" src="assets/images/doctor-section.jpeg" alt="Dr. Susheel Mimroth">
+          </div>
+          <div class="doc-info">
+            <h3>Dr. Susheel Mimroth</h3>
+            <p class="specialty">BDS, MDS (Endodontics)</p>
+            <p class="experience"><i class="fas fa-certificate text-health"></i> 15 Years Experience | Reg. No. RA-0441</p>
+            <a href="https://wa.me/919602111888?text=I%20want%20to%20request%20an%20appointment%20with%20Dr.%20Susheel%20Mimroth" class="btn btn-outline full-width">Request Consultation <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HOW IT WORKS — Steps
+       ═══════════════════════════════════════ -->
+  <section class="how-it-works section-padding">
+    <div class="container">
+      <div class="section-heading text-center fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-route"></i> Simple Process</span>
+        <h2>How It Works</h2>
+        <p>Your journey to a healthier smile in 3 simple steps.</p>
+      </div>
+      <div class="grid-3 steps-grid mt-40 stagger-children">
+        <div class="step-card fade-up-scroll">
+          <div class="step-number">1</div>
+          <h3>Request Instantly</h3>
+          <p>WhatsApp us or call +91 8209677176 to choose a preferred time slot.</p>
+        </div>
+        <div class="step-card fade-up-scroll">
+          <div class="step-number">2</div>
+          <h3>Visit the Clinic</h3>
+          <p>Meet your doctor and get examined comfortably in our modern facility.</p>
+        </div>
+        <div class="step-card fade-up-scroll">
+          <div class="step-number">3</div>
+          <h3>Get Treated & Smile</h3>
+          <p>Leave with a healthier, brighter smile and personalized care instructions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       APPOINTMENT CTA — Dark Overlay Premium
+       ═══════════════════════════════════════ -->
+  <section class="section-padding" style="padding-bottom:60px;">
+    <div class="appointment-cta text-center fade-up-scroll">
+      <h2>Request Your Appointment Today</h2>
+      <p>Expert dental care you can trust. Schedule your visit in seconds — we respond within minutes.</p>
+      <div class="trust-points">
+        <div class="trust-point"><i class="fas fa-shield-halved"></i> Certified Specialist</div>
+        <div class="trust-point"><i class="fas fa-clock"></i> Same-Day Appointments</div>
+        <div class="trust-point"><i class="fas fa-hand-holding-medical"></i> Gentle Care Promise</div>
+        <div class="trust-point"><i class="fas fa-wallet"></i> Transparent Pricing</div>
+      </div>
+      <a class='btn btn-teal' href='/contact' style='font-size:17px;padding:16px 36px;'>Request Appointment <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       REVIEWS — Premium Upgraded
+       ═══════════════════════════════════════ -->
+  <section class="reviews-section bg-light section-padding" id="reviews">
+    <div class="container">
+      <div class="section-heading text-center fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-comments"></i> Testimonials</span>
+        <h2>Patient Reviews</h2>
+        <p>See why hundreds of patients trust Shubham Dental Clinic for their dental care.</p>
+      </div>
+
+      <div class="featured-testimonial mt-40 fade-up-scroll">
+        <img loading="lazy" src="https://ui-avatars.com/api/?name=Pramiti+Mehra&background=0F3B25&color=fff&size=300" alt="Pramiti Mehra" class="ft-img">
+        <div class="ft-content">
+          <div class="stars mb-10"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="quote">"Exceptional quality of care. Dr. Sushil is highly skilled and knowledgeable, and the staff is professional and friendly."</p>
+          <div class="ft-author">
+            <h4>Pramiti Mehra</h4>
+            <p>a year ago</p>
+          </div>
+          <div class="ft-service-tag">Exceptional Care</div>
+        </div>
+      </div>
+
+      <div class="grid-3 reviews-grid mt-40 stagger-children">
+        <!-- Review 1 -->
+        <div class="review-card hover-lift fade-up-scroll">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Neeraj+Kumar&background=0F3B25&color=fff&size=52" alt="Neeraj Kumar" width="52" height="52">
+            <div>
+              <h4>Neeraj Kumar</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">6 months ago</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Very experienced doctor in severe dental cases. Polite, and the staff is very supportive."</p>
+          <div class="ft-service-tag" style="background: rgba(0,0,0,0.05); color:var(--text-secondary); margin-top:8px;">Dental Care</div>
+        </div>
+        <!-- Review 2 -->
+        <div class="review-card hover-lift fade-up-scroll">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Maksood+Ali&background=2D9B63&color=fff&size=52" alt="Maksood Ali" width="52" height="52">
+            <div>
+              <h4>Maksood Ali</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Found Dr. Susheel through Practo for a gum issue — resolved without invasive or expensive treatment. Thank you so much, doc."</p>
+          <div class="ft-service-tag" style="background: rgba(0,0,0,0.05); color:var(--text-secondary); margin-top:8px;">Gum Treatment</div>
+        </div>
+        <!-- Review 3 -->
+        <div class="review-card hover-lift fade-up-scroll">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Shivam+Bihari&background=4CAF82&color=fff&size=52" alt="Shivam Bihari" width="52" height="52">
+            <div>
+              <h4>Shivam Bihari</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Dr. Sushil is lovely and kind-hearted — saved my tooth I thought was beyond repair. Truly a perfectionist with modern technology."</p>
+          <div class="ft-service-tag" style="background: rgba(0,0,0,0.05); color:var(--text-secondary); margin-top:8px;">Tooth Preservation</div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-40 fade-up-scroll">
+        <button id="view-more-reviews-btn" class="btn btn-outline" style="cursor: pointer;" onclick="const grid = document.getElementById('more-reviews-grid'); if(grid.style.display === 'none') { grid.style.display = 'grid'; this.innerHTML = 'Hide Reviews <span class=\'btn-arrow\'><i class=\'fas fa-chevron-up\'></i></span>'; } else { grid.style.display = 'none'; this.innerHTML = 'View All Patient Reviews <span class=\'btn-arrow\'><i class=\'fas fa-chevron-down\'></i></span>'; }">View All Patient Reviews <span class="btn-arrow"><i class="fas fa-chevron-down"></i></span></button>
+      </div>
+
+      <div id="more-reviews-grid" class="grid-3 reviews-grid mt-40 stagger-children" style="display: none;">
+
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=R%20J&background=0F3B25&color=fff&size=52" alt="R J" width="52" height="52">
+            <div>
+              <h4>R J</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">a year ago</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Very good experience 👍👍 I came with an ankle problem, met Renu mam — she explained everything and started my treatment right away."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Ashwani%20Bilandi&background=2D9B63&color=fff&size=52" alt="Ashwani Bilandi" width="52" height="52">
+            <div>
+              <h4>Ashwani Bilandi</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Highly thankful to Dr. Susheel Mimroth for taking care of my broken tooth. Very intelligent and experienced Endodontist."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=bino%20rajsingh&background=4CAF82&color=fff&size=52" alt="bino rajsingh" width="52" height="52">
+            <div>
+              <h4>bino rajsingh</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Treated by Dr. Vidita — gentle and caring, unlike other physiotherapists. Thank you, doctor and Shubham Clinic."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=RINKU%20MEENA&background=1A3C5E&color=fff&size=52" alt="RINKU MEENA" width="52" height="52">
+            <div>
+              <h4>RINKU MEENA</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Service is very good, treatment procedure is great — made the right decision visiting here."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=vikram%20Yadav&background=0A7EA4&color=fff&size=52" alt="vikram Yadav" width="52" height="52">
+            <div>
+              <h4>vikram Yadav</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Dr. Deepak Rajpurohit is a physiotherapist with vast experience."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=ashish%20yadav&background=0F3B25&color=fff&size=52" alt="ashish yadav" width="52" height="52">
+            <div>
+              <h4>ashish yadav</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Dr. Deepak Rajpurohit is a good physiotherapist."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Chandu%20yogi&background=2D9B63&color=fff&size=52" alt="Chandu yogi" width="52" height="52">
+            <div>
+              <h4>Chandu yogi</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Fearless treatment at a very beautiful clinic with a very nice and caring dentist. Highly recommend, thanks Dr. Susheel."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Neeraj%20Kumar&background=4CAF82&color=fff&size=52" alt="Neeraj Kumar" width="52" height="52">
+            <div>
+              <h4>Neeraj Kumar</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Verified</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Feeling much better now — Dr. Sushil Kumar Meena is an excellent doctor."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Suhail%20Khan&background=1A3C5E&color=fff&size=52" alt="Suhail Khan" width="52" height="52">
+            <div>
+              <h4>Suhail Khan</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Happy with the treatment — everything done very nicely. Thanks, doc."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=C%20L%20Mimroth&background=0A7EA4&color=fff&size=52" alt="C L Mimroth" width="52" height="52">
+            <div>
+              <h4>C L Mimroth</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"I'll surely recommend Dr. Susheel. Thanks!"</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=MR%20L%20R%20Meena&background=0F3B25&color=fff&size=52" alt="MR L R Meena" width="52" height="52">
+            <div>
+              <h4>MR L R Meena</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Known Dr. Susheel for years — very kind and caring. My whole family has visited and appreciated him and the staff."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Gokul%20Mimroth&background=2D9B63&color=fff&size=52" alt="Gokul Mimroth" width="52" height="52">
+            <div>
+              <h4>Gokul Mimroth</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Very beautiful clinic — first of its kind I've seen in Jaipur. Doctor and staff are very caring."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Nadeem%20Miya&background=4CAF82&color=fff&size=52" alt="Nadeem Miya" width="52" height="52">
+            <div>
+              <h4>Nadeem Miya</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Highly recommend to anyone afraid of the dentist. Dr. Susheel and his staff truly care for patients."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=B%20Lal%20Meena&background=1A3C5E&color=fff&size=52" alt="B Lal Meena" width="52" height="52">
+            <div>
+              <h4>B Lal Meena</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Highly recommend — high-quality clinic with affordable charges."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Babu%20Construc&background=0A7EA4&color=fff&size=52" alt="Babu Construc" width="52" height="52">
+            <div>
+              <h4>Babu Construc</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Very skillful and knowledgeable dentist who treats patients with utmost care."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Chetram&background=0F3B25&color=fff&size=52" alt="Chetram" width="52" height="52">
+            <div>
+              <h4>Chetram</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Doctor is very good — root canal specialist with great care for patients."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Sanjay%20Verma&background=2D9B63&color=fff&size=52" alt="Sanjay Verma" width="52" height="52">
+            <div>
+              <h4>Sanjay Verma</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Excellent facility with advanced technology. Would happily visit again."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Suman%20Biha&background=4CAF82&color=fff&size=52" alt="Suman Biha" width="52" height="52">
+            <div>
+              <h4>Suman Biha</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Honest, cheerful doctor — transparent process and a painless root canal. Highly recommend."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Siddan%20Gowd&background=1A3C5E&color=fff&size=52" alt="Siddan Gowd" width="52" height="52">
+            <div>
+              <h4>Siddan Gowd</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Got a root canal done for tooth pain — affordable, professional, and well managed. Thank you, Dr. Sushil."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Philsem&background=0A7EA4&color=fff&size=52" alt="Philsem" width="52" height="52">
+            <div>
+              <h4>Philsem</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"A much-needed multispeciality clinic with a great setup. All the best, doc!"</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Sandi%20Kanwar&background=0F3B25&color=fff&size=52" alt="Sandi Kanwar" width="52" height="52">
+            <div>
+              <h4>Sandi Kanwar</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Dr. Susheel explained everything well and focused on prevention — first time I really learned how to care for my teeth."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Ajay%20Khat&background=2D9B63&color=fff&size=52" alt="Ajay Khat" width="52" height="52">
+            <div>
+              <h4>Ajay Khat</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Every step of the treatment was explained professionally, and it was completely painless. Very impressed."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Kailash%20Kot&background=4CAF82&color=fff&size=52" alt="Kailash Kot" width="52" height="52">
+            <div>
+              <h4>Kailash Kot</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"I'll surely recommend this doctor."</p>
+        </div>
+        <div class="review-card hover-lift">
+          <div class="reviewer-info">
+            <img loading="lazy" src="https://ui-avatars.com/api/?name=Raaj%20Kumar&background=1A3C5E&color=fff&size=52" alt="Raaj Kumar" width="52" height="52">
+            <div>
+              <h4>Raaj Kumar</h4>
+              <p style="font-size:12px; margin:0; color:var(--text-muted); line-height:1.2;">Google Review</p>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Very good doctor — best in his business. God bless you."</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-40 fade-up-scroll">
+        <a href="https://wa.me/919602111888?text=Hi%2C%20I%20want%20to%20request%20a%20visit." target="_blank" rel="noopener" class="btn btn-outline">Request Your Visit Today <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FINAL CTA BANNER — Gradient
+       ═══════════════════════════════════════ -->
+  <section class="section-padding" style="padding-top:0;">
+    <div class="cta-banner text-center fade-up-scroll">
+      <h2>Ready to Transform Your Smile?</h2>
+      <p class="mb-30">Request a free consultation today. Just WhatsApp us or give us a call — we respond within minutes.</p>
+      <div class="hero-ctas justify-center">
+        <a class='btn btn-teal' href='/contact'>Request Appointment <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span></a>
+        <a href="tel:+918209677176" class="btn btn-primary">Call Us <span class="btn-arrow"><i class="fas fa-phone" style="font-size:11px;"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════════════════════════════
+       FAQ SECTION
+       ═══════════════════════════════════════ -->
+  <style>
+    .faq-accordion { max-width: 800px; margin: 0 auto; }
+    .faq-card { background: white; border-radius: 16px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); border: 1px solid var(--border-light); overflow: hidden; transition: box-shadow 0.3s ease; }
+    .faq-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .faq-card.open { border-color: var(--accent); box-shadow: 0 4px 24px rgba(10,126,164,0.12); }
+    .faq-card-header { display: flex; justify-content: space-between; align-items: center; padding: 22px 28px; cursor: pointer; gap: 16px; }
+    .faq-card-header h3 { font-size: 17px; font-weight: 600; color: var(--primary); margin: 0; line-height: 1.5; }
+    .faq-card.open .faq-card-header h3 { color: var(--accent); }
+    .faq-card-header .faq-icon { width: 36px; height: 36px; min-width: 36px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 14px; transition: all 0.3s ease; }
+    .faq-card.open .faq-icon { background: var(--accent); color: white; transform: rotate(180deg); }
+    .faq-card-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
+    .faq-card.open .faq-card-body { max-height: 500px; }
+    .faq-card-body-inner { padding: 0 28px 24px; color: var(--text-secondary); font-size: 16px; line-height: 1.8; border-top: 1px solid var(--border-light); padding-top: 18px; margin: 0 20px; }
+  </style>
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-heading text-center fade-up-scroll">
+        <span class="section-tag"><i class="fas fa-question-circle"></i> Frequent Questions</span>
+        <h2>You Asked, We Answered</h2>
+        <p>Common questions our new patients ask before visiting our clinic.</p>
+      </div>
+      <div class="faq-accordion mt-40">
+
+        <!-- FAQ 1 -->
+        <div class="faq-card fade-up-scroll open" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>What treatments do you offer?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              We offer a comprehensive range of dental services to meet all your oral healthcare needs. This includes <strong>general dentistry</strong> (routine check-ups, cleanings, fillings), <strong>teeth whitening</strong> (professional in-office brightening up to 8 shades), <strong>dental implants</strong> (permanent tooth replacement), <strong>orthodontics</strong> (braces and Invisalign), <strong>root canal treatment</strong>, <strong>pediatric dentistry</strong> for children, <strong>cosmetic dentistry</strong> (veneers, bonding, smile makeovers), and <strong>emergency dental care</strong>. Every treatment is performed using the latest technology and techniques for the best possible outcomes.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>How can I request an appointment?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Requesting an appointment is quick and easy. You have three convenient options: <strong>📱 WhatsApp</strong> — tap the green WhatsApp button on the bottom-right corner of this page to send us a message instantly with your preferred date and time. <strong>📞 Phone</strong> — call us directly at <a href="tel:+918209677176" style="color:var(--accent); font-weight:600;">+91 8209677176</a> during working hours (Monday to Saturdays 10:00 a.m. to 1:30 p.m., 4:00 p.m. to 8:30 p.m.). <strong>📝 Online Form</strong> — visit our <a href='/contact' style='color:var(--accent); font-weight:600;'>Contact page</a> and fill out the booking form; we'll confirm your slot within minutes.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>Do you provide painless treatment?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Yes, patient comfort is our top priority. We use <strong>advanced local anaesthesia techniques</strong> and <strong>computer-controlled delivery systems</strong> that make injections virtually painless. For patients with dental anxiety, we also offer <strong>sedation dentistry options</strong> including nitrous oxide (laughing gas) for a completely relaxed experience. Our clinic is equipped with the latest minimally invasive tools that significantly reduce discomfort during and after procedures. Many of our patients are pleasantly surprised at how comfortable their visit turns out to be.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>Are emergency dental services available?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Absolutely. We understand that dental emergencies — such as <strong>severe toothaches, broken or knocked-out teeth, swelling, or trauma</strong> — can happen anytime and require immediate attention. We reserve dedicated time slots every day specifically for emergency cases. If you're experiencing a dental emergency, <a href="https://wa.me/919602111888?text=URGENT%3A%20I%20need%20emergency%20dental%20care%20immediately.%20Please%20respond%20ASAP." target="_blank" rel="noopener" style="color:var(--accent); font-weight:600;">message us on WhatsApp with "URGENT"</a> or call <a href="tel:+918209677176" style="color:var(--accent); font-weight:600;">+91 8209677176</a> and we will prioritise your visit for the same day.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>Do you offer cosmetic dentistry?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Yes, we offer a full suite of <strong>cosmetic dentistry services</strong> designed to transform your smile safely and predictably. This includes <strong>professional teeth whitening</strong> (in-office and take-home kits), <strong>dental veneers</strong> (porcelain and composite), <strong>dental bonding</strong> for chipped or discoloured teeth, and <strong>complete smile makeover</strong> programmes. During your initial consultation, our cosmetic dentist will evaluate your goals, discuss available options, and create a personalised treatment plan tailored to achieve the smile you've always wanted.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>What are your clinic timings and location?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Our clinic is open <strong>Monday to Saturday from 10:00 AM to 1:30 PM & 4:00 PM to 8:00 PM</strong> and on <strong>Sundays from 10:30 AM to 1:00 PM</strong> (Emergency only). We are conveniently located in a well-connected area with ample parking. For exact directions, visit our <a href='/contact' style='color:var(--accent); font-weight:600;'>Contact page</a> which includes an embedded Google Map. You can also call us at <a href="tel:+918209677176" style="color:var(--accent); font-weight:600;">+91 8209677176</a> for directions or any other queries.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 7 -->
+        <div class="faq-card fade-up-scroll" onclick="toggleFaq(this)">
+          <div class="faq-card-header">
+            <h3>How much do your treatments cost?</h3>
+            <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-card-body">
+            <div class="faq-card-body-inner">
+              Treatment costs vary depending on the specific procedure, complexity, and materials used. We believe in <strong>complete transparency</strong> — before starting any treatment, our dentist will provide you with a detailed treatment plan including an itemised cost estimate, so there are no surprises. We also offer <strong>flexible payment options</strong>. For a personalised estimate, feel free to <a href="https://wa.me/919602111888?text=Hello%2C%20I%20would%20like%20to%20know%20the%20cost%20of%20dental%20treatment." target="_blank" rel="noopener" style="color:var(--accent); font-weight:600;">WhatsApp us</a> with details of your concern.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <script>
+    function toggleFaq(card) {
+      const allCards = document.querySelectorAll('.faq-card');
+      allCards.forEach(c => { if (c !== card) c.classList.remove('open'); });
+      card.classList.toggle('open');
+    }
+  </script>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════ -->
+  <footer class="footer bg-primary text-white">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class='logo text-white' href='/'>
+            <i class="fas fa-tooth"></i> Shubham Dental Clinic
+          </a>
+          <p class="mt-20">Blending Art, Skill & Precision Keeping your smiles bright and healthy for years.</p>
+          <div class="social-icons mt-20">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href='/about'>About Us</a></li>
+            <li><a href='/doctor'>Our Doctor</a></li>
+            <li><a href='/faq'>FAQs</a></li>
+            <li><a href='/contact'>Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Services</h3>
+          <ul>
+            <li><a href='/service-rootcanal'>Root Canal Treatment</a></li>
+            <li><a href='/service-general'>Restorative Dentistry</a></li>
+            <li><a href='/service-cosmetic'>Cosmetic Dentistry</a></li>
+            <li><a href='/service-implants'>Dental Implants</a></li>
+            <li><a href='/service-pediatric'>Kids Dental Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> <a href="tel:+918209677176">+91 8209677176</a></li>
+            <li><i class="fab fa-whatsapp text-whatsapp"></i> <a href="https://wa.me/919602111888">wa.me/919602111888</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Maharana Pratap Circle, 171/06, Haldighati Marg, Opp. Mewar Apartment, Sector 17, Pratap Nagar, Jaipur, Rajasthan 302033</li>
+            <li><i class="far fa-clock"></i> Monday to Saturdays 10:00 a.m. to 1:30 p.m., 4:00 p.m. to 8:30 p.m.<br>Sunday from 11:00 a.m. to 1:00 p.m., or an emergency appointment</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Shubham Dental Clinic. All rights reserved. | <a href='/privacy-policy' style='color: rgba(255,255,255,0.7);'>Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+</html>
